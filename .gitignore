@@ -8,3 +8,8 @@ build/
 __pycache__/
 .DS_Store
 local.properties
+
+# 签名文件不入库
+*.keystore
+*.jks
+*.p12
