@@ -1,0 +1,10 @@
+# 构建与打包产物
+build/
+.gradle/
+*.apk
+*.zip
+*.class
+*.pyc
+__pycache__/
+.DS_Store
+local.properties
